@@ -34,6 +34,7 @@ func answerHandler(w http.ResponseWriter, r *http.Request) {
 	w.Header().Set("Content-Type", "application/json")
 	w.WriteHeader(http.StatusOK)
 
-	resp := Response{Message: strconv.Itoa(shared.GetAnswer())}
+	responseNumber := 79 + shared.GetAnswer()
+	resp := Response{Message: strconv.Itoa(responseNumber)}
 	json.NewEncoder(w).Encode(resp)
 }
