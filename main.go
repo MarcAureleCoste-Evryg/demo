@@ -8,6 +8,10 @@ import (
 func main() {
 	http.HandleFunc("/hello", helloHandler)
 	http.HandleFunc("/answer", answerHandler)
+	http.HandleFunc("/add", addHandler)
+	http.HandleFunc("/sub", subHandler)
+	http.HandleFunc("/mult", multHandler)
+	http.HandleFunc("/div", divHandler)
 
 	fmt.Println("Server starting on :8080...")
 	if err := http.ListenAndServe(":8080", nil); err != nil {
