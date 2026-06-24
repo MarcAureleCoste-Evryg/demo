@@ -12,6 +12,7 @@ func main() {
 	http.HandleFunc("/sub", subHandler)
 	http.HandleFunc("/mult", multHandler)
 	http.HandleFunc("/div", divHandler)
+	http.HandleFunc("/hook", echoHandler)
 
 	fmt.Println("Server starting on :8080...")
 	if err := http.ListenAndServe(":8080", nil); err != nil {
